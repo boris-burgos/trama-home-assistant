@@ -1,5 +1,5 @@
 name: Trama
-version: "0.4.0"
+version: "0.5.0"
 slug: trama
 description: Una app que construye apps. Tus datos, en tu casa.
 url: https://github.com/boris-burgos/trama-home-assistant
@@ -15,6 +15,9 @@ panel_title: Trama
 panel_admin: false
 # Para avisar en el móvil de cada persona cuando salta una regla.
 homeassistant_api: true
+# Para que su agente pueda usar las colecciones que cada persona elija.
+discovery:
+  - mcp
 # Se para unos segundos mientras se copia: así la base de datos nunca queda a medias. Los móviles siguen funcionando sin conexión.
 backup: cold
 watchdog: http://[HOST]:[PORT:8099]/api/health
